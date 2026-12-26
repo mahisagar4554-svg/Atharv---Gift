@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0809">
+<title>A quiet gift for Atharv</title>
+<meta name="description" content="As 2026 comes to a close — a quiet gift waiting for you.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%E2%99%A5%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0809;
+  --bg-soft:#141014;
+  --ink:#f0e4d4;
+  --ink-dim:#b3a291;
+  --gold:#d9b46c;
+  --gold-dim:#8a6f3f;
+  --rose:#c97a86;
+  --line:rgba(240,228,212,.12);
+  --serif:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans:"Plus Jakarta Sans", "Segoe UI", Helvetica, Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--sans); font-weight:300; font-size:17px; line-height:1.7;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+body::before{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0;
+  background:
+    radial-gradient(ellipse 70% 45% at 50% -5%, rgba(217,180,108,.13), transparent 70%),
+    radial-gradient(ellipse 55% 40% at 85% 100%, rgba(201,122,134,.08), transparent 70%),
+    radial-gradient(1.4px 1.4px at 8% 14%, rgba(255,244,225,.55), transparent 65%),
+    radial-gradient(1.2px 1.2px at 22% 62%, rgba(255,244,225,.4), transparent 65%),
+    radial-gradient(1.6px 1.6px at 37% 28%, rgba(255,244,225,.5), transparent 65%),
+    radial-gradient(1.2px 1.2px at 52% 8%, rgba(255,244,225,.35), transparent 65%),
+    radial-gradient(1.5px 1.5px at 66% 44%, rgba(255,244,225,.5), transparent 65%),
+    radial-gradient(1.2px 1.2px at 79% 18%, rgba(255,244,225,.4), transparent 65%),
+    radial-gradient(1.6px 1.6px at 91% 71%, rgba(255,244,225,.45), transparent 65%),
+    radial-gradient(1.2px 1.2px at 12% 88%, rgba(255,244,225,.35), transparent 65%),
+    radial-gradient(1.4px 1.4px at 44% 78%, rgba(255,244,225,.3), transparent 65%),
+    radial-gradient(1.2px 1.2px at 72% 92%, rgba(255,244,225,.35), transparent 65%),
+    radial-gradient(1.5px 1.5px at 58% 58%, rgba(255,244,225,.28), transparent 65%);
+}
+body::after{
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main{position:relative; z-index:1}
+.chapter{
+  position:relative; min-height:100svh; display:flex; align-items:center; justify-content:center;
+  padding:clamp(64px,12vh,120px) 22px;
+}
+.chapter__inner{width:100%; max-width:680px}
+.eyebrow{
+  font-family:var(--sans); font-size:.72rem; letter-spacing:.32em; text-transform:uppercase;
+  color:var(--gold); margin:0 0 18px; font-weight:400;
+}
+.reveal{opacity:0; transform:translateY(22px); transition:opacity .9s cubic-bezier(.22,.61,.36,1), transform .9s cubic-bezier(.22,.61,.36,1)}
+.reveal.in{opacity:1; transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1; transform:none; transition:none}
+  .gate{transition:none !important}
+}
+
+/* ---------- Gate ---------- */
+.gate{
+  position:fixed; inset:0; z-index:100; display:flex; align-items:center; justify-content:center;
+  padding:28px; text-align:center; background:var(--bg);
+  transition:opacity .9s ease, visibility .9s ease;
+}
+.gate.is-open{opacity:0; visibility:hidden; pointer-events:none}
+.gate__inner{max-width:520px}
+.gate .name{
+  font-family:var(--serif); font-weight:400; letter-spacing:.14em;
+  font-size:clamp(3rem,13vw,5.6rem); line-height:1; margin:0 0 10px; color:var(--ink);
+}
+.gate__prompt{
+  font-family:var(--serif); font-style:italic; font-weight:300;
+  font-size:clamp(1.25rem,4.4vw,1.7rem); color:var(--ink-dim); margin:0 0 44px;
+}
+.gate__btn{
+  appearance:none; cursor:pointer; font-family:var(--sans); font-weight:400;
+  font-size:.82rem; letter-spacing:.26em; text-transform:uppercase;
+  color:var(--gold); background:transparent; border:1px solid var(--gold-dim);
+  padding:16px 34px 16px 38px; border-radius:999px;
+  transition:background .35s ease, color .35s ease, border-color .35s ease, transform .35s ease;
+}
+.gate__btn:hover,.gate__btn:focus-visible{background:var(--gold); color:#1a1208; border-color:var(--gold); transform:translateY(-1px)}
+.gate__btn:focus-visible{outline:2px solid var(--gold); outline-offset:4px}
+.gate__hint{margin:26px 0 0; font-size:.72rem; letter-spacing:.18em; text-transform:uppercase; color:rgba(179,162,145,.6)}
+
+/* ---------- Arrival ---------- */
+.arrival{text-align:center}
+.arrival .name{
+  font-family:var(--serif); font-weight:400; letter-spacing:.16em;
+  font-size:clamp(2.8rem,12vw,5rem); line-height:1; margin:0 0 26px;
+}
+.arrival__sub{
+  font-family:var(--serif); font-style:italic; font-weight:300;
+  font-size:clamp(1.2rem,4.2vw,1.6rem); line-height:1.65; color:var(--ink-dim);
+  margin:0 auto; max-width:520px; white-space:pre-line;
+}
+.scroll-cue{
+  display:inline-flex; flex-direction:column; align-items:center; gap:10px;
+  margin-top:56px; font-size:.68rem; letter-spacing:.28em; text-transform:uppercase;
+  color:rgba(179,162,145,.65); text-decoration:none;
+}
+.scroll-cue span{display:block; width:1px; height:46px; background:linear-gradient(var(--gold), transparent); animation:cue 2.6s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:scaleY(.55); opacity:.5}50%{transform:scaleY(1); opacity:1}}
+@media (prefers-reduced-motion:reduce){.scroll-cue span{animation:none}}
+
+/* ---------- Letter ---------- */
+.letter-card{
+  background:linear-gradient(180deg, rgba(240,228,212,.055), rgba(240,228,212,.015));
+  border:1px solid var(--line); border-radius:22px;
+  padding:clamp(30px,6vw,58px) clamp(24px,6vw,54px);
+  box-shadow:0 30px 80px rgba(0,0,0,.45);
+}
+.letter-card h2{
+  font-family:var(--serif); font-weight:400; font-size:clamp(1.7rem,5.4vw,2.5rem);
+  line-height:1.25; margin:0 0 8px; color:var(--ink);
+}
+.letter-date{font-size:.72rem; letter-spacing:.28em; text-transform:uppercase; color:var(--gold); margin:0 0 34px}
+.letter-salutation{font-family:var(--serif); font-style:italic; font-size:clamp(1.35rem,4vw,1.7rem); margin:0 0 22px}
+.letter-body p{font-family:var(--serif); font-weight:300; font-size:clamp(1.1rem,3.5vw,1.32rem); line-height:1.85; color:#e8dbc9; margin:0 0 1.15em}
+.letter-body p:last-child{margin-bottom:0}
+.letter-signoff{font-family:var(--serif); font-style:italic; font-size:clamp(1.15rem,3.4vw,1.4rem); color:var(--ink-dim); margin:34px 0 4px}
+.letter-sender{font-family:var(--serif); font-size:clamp(1.3rem,4vw,1.6rem); color:var(--gold); margin:0}
+
+/* ---------- Video ---------- */
+.media-head h2{font-family:var(--serif); font-weight:400; font-size:clamp(1.6rem,5vw,2.3rem); line-height:1.3; margin:0 0 22px}
+.video-frame{border:1px solid var(--line); border-radius:18px; overflow:hidden; background:#000; box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.video-frame video{display:block; width:100%; max-height:72svh; background:#000}
+.video-caption{font-family:var(--serif); font-style:italic; color:var(--ink-dim); margin:18px 0 0; white-space:pre-line}
+
+/* ---------- Gallery ---------- */
+.gallery-head h2{font-family:var(--serif); font-weight:400; font-size:clamp(1.8rem,5.6vw,2.5rem); margin:0 0 10px}
+.gallery-sub{color:var(--ink-dim); margin:0 0 34px; font-size:.95rem}
+.gallery-grid{columns:2; column-gap:14px}
+.gallery-grid figure{break-inside:avoid; margin:0 0 14px; position:relative; cursor:zoom-in; border-radius:14px; overflow:hidden; border:1px solid var(--line); background:#1a1418}
+.gallery-grid img{display:block; width:100%; height:auto; transition:transform .6s ease}
+.gallery-grid figure:hover img{transform:scale(1.03)}
+.gallery-grid figcaption{
+  position:absolute; left:0; right:0; bottom:0; padding:22px 14px 10px;
+  font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:#f0e4d4;
+  background:linear-gradient(transparent, rgba(0,0,0,.6)); pointer-events:none;
+}
+@media (max-width:560px){.gallery-grid{columns:1}}
+
+/* ---------- Lightbox ---------- */
+.lightbox{
+  position:fixed; inset:0; z-index:200; display:none; align-items:center; justify-content:center;
+  background:rgba(8,6,7,.94); padding:22px;
+}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:100%; max-height:86svh; border-radius:12px; box-shadow:0 30px 90px rgba(0,0,0,.7)}
+.lightbox__close,.lightbox__nav{
+  position:absolute; background:rgba(240,228,212,.08); border:1px solid var(--line); color:var(--ink);
+  border-radius:999px; cursor:pointer; font-size:1.1rem; line-height:1; padding:12px 16px;
+  transition:background .25s ease;
+}
+.lightbox__close:hover,.lightbox__nav:hover{background:rgba(240,228,212,.18)}
+.lightbox__close{top:18px; right:18px}
+.lightbox__nav.prev{left:16px; top:50%; transform:translateY(-50%)}
+.lightbox__nav.next{right:16px; top:50%; transform:translateY(-50%)}
+.lightbox__count{position:absolute; bottom:20px; left:0; right:0; text-align:center; font-size:.72rem; letter-spacing:.24em; color:var(--ink-dim)}
+
+/* ---------- New year ---------- */
+.newyear{text-align:center}
+.newyear__years{font-family:var(--serif); font-size:clamp(1.1rem,3.6vw,1.4rem); letter-spacing:.3em; color:var(--gold); margin:0 0 30px}
+.countdown{display:flex; justify-content:center; gap:clamp(10px,3.4vw,28px); margin:0 0 44px}
+.countdown__cell{min-width:64px}
+.countdown__num{font-family:var(--serif); font-weight:400; font-size:clamp(2.2rem,9vw,3.6rem); line-height:1; color:var(--ink); font-variant-numeric:tabular-nums}
+.countdown__label{font-size:.62rem; letter-spacing:.26em; text-transform:uppercase; color:var(--ink-dim); margin-top:10px}
+.countdown__done{font-family:var(--serif); font-style:italic; font-size:clamp(1.2rem,4vw,1.5rem); color:var(--ink-dim); margin:0 0 44px}
+.newyear h2{font-family:var(--serif); font-weight:400; font-size:clamp(2.2rem,9vw,4rem); line-height:1.1; margin:0 0 22px}
+.newyear__sub{font-family:var(--serif); font-style:italic; font-weight:300; font-size:clamp(1.15rem,3.8vw,1.45rem); color:var(--ink-dim); max-width:520px; margin:0 auto 26px}
+.newyear__closing{font-family:var(--serif); font-size:clamp(1.05rem,3.2vw,1.25rem); color:var(--gold); margin:0}
+.footer-note{margin:56px 0 0; font-size:.68rem; letter-spacing:.22em; text-transform:uppercase; color:rgba(179,162,145,.45)}
+
+/* ---------- Rail ---------- */
+.rail{position:fixed; right:22px; top:50%; transform:translateY(-50%); z-index:50; display:flex; flex-direction:column; gap:14px}
+.rail a{display:block; width:8px; height:8px; border-radius:50%; background:rgba(240,228,212,.22); transition:background .3s ease, transform .3s ease}
+.rail a:hover{background:rgba(240,228,212,.5)}
+.rail a.is-active{background:var(--gold); transform:scale(1.35)}
+@media (max-width:820px){.rail{display:none}}
+
+/* ---------- Audio toggle ---------- */
+.audio-toggle{
+  position:fixed; right:18px; bottom:18px; z-index:60; width:46px; height:46px; border-radius:50%;
+  border:1px solid var(--line); background:rgba(20,16,20,.72); backdrop-filter:blur(8px);
+  color:var(--gold); cursor:pointer; display:grid; place-items:center; padding:0;
+  transition:background .3s ease, border-color .3s ease;
+}
+.audio-toggle:hover{background:rgba(40,32,36,.9); border-color:var(--gold-dim)}
+.audio-toggle svg{width:20px; height:20px}
+.audio-toggle .off{display:none}
+.audio-toggle.is-muted .on{display:none}
+.audio-toggle.is-muted .off{display:block}
+.audio-toggle.is-muted{color:var(--ink-dim)}
+</style>
+</head>
+<body>
+
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateName">
+  <div class="gate__inner">
+    <p class="eyebrow">As 2026 comes to a close</p>
+    <h1 class="name" id="gateName">ATHARV</h1>
+    <p class="gate__prompt">A quiet gift waiting for you</p>
+    <button class="gate__btn" id="openGift" type="button">Open the gift</button>
+    <p class="gate__hint">Best with sound on</p>
+  </div>
+</div>
+
+<nav class="rail" aria-label="Chapters">
+  <a href="#arrival" data-target="arrival" title="Arrival"></a>
+  <a href="#letter" data-target="letter" title="Letter"></a>
+  <a href="#video" data-target="video" title="Video"></a>
+  <a href="#gallery" data-target="gallery" title="Photographs"></a>
+  <a href="#newyear" data-target="newyear" title="New Year"></a>
+</nav>
+
+<button class="audio-toggle" id="audioToggle" type="button" aria-label="Toggle music">
+  <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>
+  <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path d="M3 3l18 18"/></svg>
+</button>
+
+<main>
+
+  <section class="chapter arrival" id="arrival">
+    <div class="chapter__inner">
+      <p class="eyebrow reveal">As 2026 comes to a close</p>
+      <h2 class="name reveal">ATHARV</h2>
+      <p class="arrival__sub reveal">Thank you for everything we shared , the moments of happiness, sadness and each emotion which we faced together. I love you so much</p>
+      <a class="scroll-cue reveal" href="#letter">Scroll<span></span></a>
+    </div>
+  </section>
+
+  <section class="chapter" id="letter">
+    <div class="chapter__inner">
+      <article class="letter-card reveal">
+        <h2>I dedicate this song for you my love</h2>
+        <p class="letter-date">December 2026</p>
+        <p class="letter-salutation">My Atharv</p>
+        <div class="letter-body">
+          <p>The moments we spent together even if it was all online but the feeling and love was something that I can't describe in words. Every situation we faced together even if it was the distance of that one year, the fights or the unsaid words and feelings. I only see the love in those situations. Beside everything, the moment that I still cherish is when we met first time in kangra. We didn't talk much neither we got some time for us but the presence was enough to feel the love.</p>
+          <p>I don't know anything about my past because i really don't want to feel the pain but I want to feel the love of yours for me. The distance is the only barrier where I can't show how much devotion and love I have for you. I can't express the feelings I have for you in words. I want to forget everything about my past and I want to trust you again blindly.</p>
+          <p>I spent my childhood with my parents and I want to spend the rest of my life with you , i want to take my last breath while holding on you , your arms around me and my last breaths are ending. If I get another life , I want to be with you and only you.</p>
+          <p>I love you so much Atharv.</p>
+        </div>
+        <p class="letter-signoff">Your one and only love</p>
+        <p class="letter-sender">Your Mahi</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="chapter" id="video">
+    <div class="chapter__inner">
+      <div class="media-head reveal">
+        <p class="eyebrow">One small reel</p>
+        <h2>Video hi nhi thi attach krne ke liye 💔.. isko accept kr lijiyega</h2>
+      </div>
+      <div class="video-frame reveal">
+        <video id="giftVideo" controls playsinline preload="metadata" poster="media/p3.jpg">
+          <source src="media/video.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter" id="gallery">
+    <div class="chapter__inner">
+      <div class="gallery-head reveal">
+        <p class="eyebrow">The journey</p>
+        <h2>Frames from the journey</h2>
+        <p class="gallery-sub">Tap any photograph to open it full screen.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="reveal" data-index="0"><img src="media/p1.jpg" alt="The two of us, 2026" loading="lazy" width="720" height="325"><figcaption>2026</figcaption></figure>
+        <figure class="reveal" data-index="1"><img src="media/p2.jpg" alt="The two of us, 2026" loading="lazy" width="392" height="343"><figcaption>2026</figcaption></figure>
+        <figure class="reveal" data-index="2"><img src="media/p3.jpg" alt="The two of us, 2026" loading="lazy" width="960" height="788"><figcaption>2026</figcaption></figure>
+        <figure class="reveal" data-index="3"><img src="media/p4.jpg" alt="The two of us, 2026" loading="lazy" width="720" height="540"><figcaption>2026</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter newyear" id="newyear">
+    <div class="chapter__inner">
+      <p class="newyear__years reveal">2026 &nbsp;→&nbsp; 2027</p>
+      <div class="countdown reveal" id="countdown" aria-live="off">
+        <div class="countdown__cell"><div class="countdown__num" id="cdDays">00</div><div class="countdown__label">Days</div></div>
+        <div class="countdown__cell"><div class="countdown__num" id="cdHours">00</div><div class="countdown__label">Hours</div></div>
+        <div class="countdown__cell"><div class="countdown__num" id="cdMins">00</div><div class="countdown__label">Minutes</div></div>
+        <div class="countdown__cell"><div class="countdown__num" id="cdSecs">00</div><div class="countdown__label">Seconds</div></div>
+      </div>
+      <p class="countdown__done reveal" id="countdownDone" hidden>And here we are.</p>
+      <h2 class="reveal">Happy New Year Atharv</h2>
+      <p class="newyear__sub reveal">I hope you will love this small gift. I love you so much Atharv</p>
+      <p class="newyear__closing reveal">Thank you for being with me through the years.</p>
+      <p class="footer-note reveal">With love, Your Mahi</p>
+    </div>
+  </section>
+
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph">
+  <button class="lightbox__close" id="lbClose" type="button" aria-label="Close">✕</button>
+  <button class="lightbox__nav prev" id="lbPrev" type="button" aria-label="Previous">‹</button>
+  <img id="lbImg" src="" alt="">
+  <button class="lightbox__nav next" id="lbNext" type="button" aria-label="Next">›</button>
+  <div class="lightbox__count" id="lbCount"></div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var gate = document.getElementById('gate');
+  var openBtn = document.getElementById('openGift');
+  var audio = new Audio();
+  audio.loop = true;
+  audio.preload = 'none';
+  var musicOn = true;
+  var currentTrack = null;
+
+  var trackBySection = {
+    arrival: 'media/song-gate.mp3',
+    letter: 'media/song-letter.mp3',
+    video: null,
+    gallery: 'media/song-gallery.mp3',
+    newyear: 'media/song-gallery.mp3'
+  };
+
+  function playTrack(src){
+    if(!src){ audio.pause(); return; }
+    if(currentTrack === src){ if(musicOn){ audio.play().catch(function(){}); } return; }
+    currentTrack = src;
+    audio.src = src;
+    if(musicOn){ audio.play().catch(function(){}); }
+  }
+
+  var audioToggle = document.getElementById('audioToggle');
+  audioToggle.addEventListener('click', function(){
+    musicOn = !musicOn;
+    audioToggle.classList.toggle('is-muted', !musicOn);
+    if(musicOn){ audio.play().catch(function(){}); } else { audio.pause(); }
+  });
+
+  var opened = false;
+  function openGift(){
+    if(opened) return;
+    opened = true;
+    gate.classList.add('is-open');
+    document.body.style.overflow = '';
+    playTrack(trackBySection.arrival);
+    setTimeout(function(){ gate.style.display = 'none'; }, 950);
+  }
+  document.body.style.overflow = 'hidden';
+  openBtn.addEventListener('click', openGift);
+
+  /* reveal on scroll */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target); }
+      });
+    }, {threshold: 0.12});
+    revealEls.forEach(function(el){ ro.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* active chapter + music */
+  var sections = document.querySelectorAll('.chapter');
+  var railLinks = document.querySelectorAll('.rail a');
+  function setActive(id){
+    railLinks.forEach(function(a){ a.classList.toggle('is-active', a.dataset.target === id); });
+    if(opened) playTrack(trackBySection[id]);
+  }
+  if('IntersectionObserver' in window){
+    var so = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ setActive(e.target.id); }
+      });
+    }, {rootMargin: '-45% 0px -45% 0px'});
+    sections.forEach(function(s){ so.observe(s); });
+  }
+
+  /* video pauses the music while playing */
+  var video = document.getElementById('giftVideo');
+  if(video){
+    video.addEventListener('play', function(){ audio.pause(); });
+    video.addEventListener('pause', function(){ if(musicOn && currentTrack){ audio.play().catch(function(){}); } });
+    video.addEventListener('ended', function(){ if(musicOn && currentTrack){ audio.play().catch(function(){}); } });
+  }
+
+  /* lightbox */
+  var figures = Array.prototype.slice.call(document.querySelectorAll('.gallery-grid figure'));
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lbImg');
+  var lbCount = document.getElementById('lbCount');
+  var lbIndex = 0;
+
+  function showLb(i){
+    lbIndex = (i + figures.length) % figures.length;
+    var img = figures[lbIndex].querySelector('img');
+    lbImg.src = img.currentSrc || img.src;
+    lbImg.alt = img.alt;
+    lbCount.textContent = (lbIndex + 1) + ' / ' + figures.length;
+  }
+  function openLb(i){ showLb(i); lb.classList.add('is-open'); document.body.style.overflow = 'hidden'; }
+  function closeLb(){ lb.classList.remove('is-open'); document.body.style.overflow = ''; }
+
+  figures.forEach(function(fig, i){
+    fig.addEventListener('click', function(){ openLb(i); });
+  });
+  document.getElementById('lbClose').addEventListener('click', closeLb);
+  document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); showLb(lbIndex - 1); });
+  document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); showLb(lbIndex + 1); });
+  lb.addEventListener('click', function(e){ if(e.target === lb){ closeLb(); } });
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('is-open')) return;
+    if(e.key === 'Escape') closeLb();
+    if(e.key === 'ArrowLeft') showLb(lbIndex - 1);
+    if(e.key === 'ArrowRight') showLb(lbIndex + 1);
+  });
+
+  /* countdown to 1 Jan 2027, local time */
+  var target = new Date(2027, 0, 1, 0, 0, 0).getTime();
+  var cd = document.getElementById('countdown');
+  var cdDone = document.getElementById('countdownDone');
+  function pad(n){ return n < 10 ? '0' + n : '' + n; }
+  function tick(){
+    var diff = target - Date.now();
+    if(diff <= 0){
+      cd.hidden = true;
+      cdDone.hidden = false;
+      return;
+    }
+    var s = Math.floor(diff / 1000);
+    document.getElementById('cdDays').textContent = pad(Math.floor(s / 86400));
+    document.getElementById('cdHours').textContent = pad(Math.floor((s % 86400) / 3600));
+    document.getElementById('cdMins').textContent = pad(Math.floor((s % 3600) / 60));
+    document.getElementById('cdSecs').textContent = pad(s % 60);
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+</body>
+</html>
